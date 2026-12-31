@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="my">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#170b35">
+  <meta name="description" content="A colorful, interactive New Year 2027 greeting.">
+  <title>Happy New Year 2027 ✨</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Noto+Sans+Myanmar:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="celebration-canvas" aria-hidden="true"></canvas>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+  <div class="ambient ambient-three"></div>
+
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="New Year home"><span class="brand-spark">✦</span> NEW YEAR <span>2027</span></a>
+    <button class="music-toggle" id="musicToggle" type="button" aria-pressed="false">
+      <span id="musicIcon">♫</span><span id="musicLabel">Music Off</span>
+    </button>
+  </header>
+
+  <main>
+    <section class="hero screen active" id="home">
+      <div class="eyebrow"><span class="eyebrow-dot"></span> A LITTLE MAGIC FOR A BRAND NEW YEAR</div>
+      <p class="goodbye">GOODBYE <span>2026</span></p>
+      <h1 class="year-title"><span class="hello">HELLO</span><span class="year">2027<span class="year-star">✧</span></span></h1>
+      <p class="hero-subtitle">New year. New hopes. Beautiful beginnings.</p>
+      <div class="hero-decor decor-left">✧</div>
+      <div class="hero-decor decor-right">✦</div>
+      <button class="primary-button" id="openSurprise" type="button">
+        <span>Open Your New Year Surprise</span><span class="button-arrow">↗</span>
+      </button>
+      <p class="tiny-note">A little surprise is waiting for you ♡</p>
+      <div class="scroll-hint"><span></span> LET THE MAGIC BEGIN</div>
+    </section>
+
+    <section class="gift-screen screen" id="giftScreen" aria-hidden="true">
+      <p class="section-kicker">SOMETHING SPECIAL FOR YOU</p>
+      <h2 class="section-title">A little gift, <em>just for you</em></h2>
+      <p class="section-description">Tap the gift to unwrap your New Year wishes.</p>
+      <button class="gift-button" id="giftButton" type="button" aria-label="Open the New Year gift">
+        <span class="gift-glow"></span>
+        <span class="gift-box">
+          <span class="gift-lid"><span class="gift-bow">✿</span></span>
+          <span class="gift-body"><span class="gift-ribbon"></span><span class="gift-ribbon-horizontal"></span></span>
+        </span>
+        <span class="gift-shadow"></span>
+      </button>
+      <p class="tap-hint" id="tapHint">TAP TO OPEN ✨</p>
+    </section>
+
+    <section class="message-screen screen" id="messageScreen" aria-hidden="true">
+      <div class="message-card">
+        <div class="card-topline"><span>✦</span> A NEW YEAR WISH <span>✦</span></div>
+        <div class="message-icon">💌</div>
+        <p class="message-pretitle">To someone wonderful...</p>
+        <h2 class="message-heading">May your 2027 be <span>magical!</span></h2>
+        <div class="message-divider"><i></i><span>✧</span><i></i></div>
+        <p class="greeting-text" id="greetingText"></p>
+        <div class="signature">With warm wishes <span>♡</span></div>
+        <div class="card-sparkle sparkle-a">✦</div>
+        <div class="card-sparkle sparkle-b">✧</div>
+      </div>
+      <div class="message-actions">
+        <button class="secondary-button" id="replayButton" type="button">↻ Replay surprise</button>
+        <button class="secondary-button share-button" id="shareButton" type="button">↗ Share this wish</button>
+      </div>
+      <p class="closing-line">Here’s to fresh starts and happy moments. ✨</p>
+    </section>
+  </main>
+
+  <footer>MADE WITH <span>♥</span> FOR A BRIGHTER 2027</footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
